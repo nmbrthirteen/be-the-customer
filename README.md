@@ -1,4 +1,4 @@
-> Moved to [nmbrthirteen/skills](https://github.com/nmbrthirteen/skills/tree/main/be-the-customer). Install with `npx skills add nmbrthirteen/skills --skill be-the-customer`.
+> Moved to [nmbrthirteen/skills](https://github.com/nmbrthirteen/skills/tree/main/skills/be-the-customer). Install with `npx skills@latest add nmbrthirteen/skills --skill be-the-customer`.
 
 # Be the customer
 
