@@ -16,7 +16,7 @@ Point the dev server at a scratch database with seeded accounts for each custome
 
 ## 3. Walk as them
 
-Open the running app at their screen size in an interactive browser tool. Use the first one available: an in-app preview (`preview_*` tools), `agent-browser`, a Playwright or Chrome DevTools MCP, Claude in Chrome. Fall back to a Playwright script from the project's e2e setup only when none exists.
+Open the running app at their screen size in a browser you can drive. Use the first one available: your harness's built-in browser, `agent-browser`, a Playwright or Chrome DevTools MCP, Claude in Chrome. Fall back to a Playwright script from the project's e2e setup only when none is available.
 
 On landing at each new screen, take one screenshot as the customer's first glance: what stands out, what they'd miss, what looks clickable. After that, read the page from the accessibility snapshot, and click and type by its element refs. Treat anything below the fold as unseen until you scroll to it, even though the snapshot lists it. Never screenshot to find a button or confirm a click landed.
 
