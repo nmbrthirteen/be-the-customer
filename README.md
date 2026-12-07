@@ -1,3 +1,5 @@
+> Moved to [nmbrthirteen/skills](https://github.com/nmbrthirteen/skills/tree/main/be-the-customer). Install with `npx skills add nmbrthirteen/skills --skill be-the-customer`.
+
 # Be the customer
 
 An agent skill that uses your app as your real customers would, finds where they get stuck, and fixes the top 5 problems.
